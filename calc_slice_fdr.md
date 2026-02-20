@@ -32,7 +32,7 @@
 ```
 
 ## Endpoint
-https://db-dev.jpostdb.org/proxy/sparql
+{{SPARQLIST_EP}}
 
 ## `peptide_union`
 ```sparql

@@ -19,7 +19,7 @@
 ```
 
 ## Endpoint
-https://db-dev.jpostdb.org/proxy/sparql
+{{SPARQLIST_EP}}
 
 ## `pep`
 ```sparql
